@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>PREVIEW - daily YouTube block (not live)</title>
+<style>body{margin:0;background:#f0f5f8;font-family:Arial,sans-serif;color:#152331}.pv{padding:18px 16px;background:#ffda3e;color:#081622;font-weight:700;text-align:center;font-size:14px}.fake{padding:60px 16px;text-align:center;color:#546574}</style></head><body>
+<div class="pv">PREVIEW ONLY - not on smrdetailing.com. Add ?d=YYYY-MM-DD to see another day's pick.</div>
+<div class="fake">[ homepage content above ]</div>
+<script>var q=new URLSearchParams(location.search).get('d');if(q&&/^\d{4}-\d{2}-\d{2}$/.test(q))window.SMR_DYT_TODAY=q;</script>
+<!-- SMR daily YouTube video (staged Nov 27 2026). One featured video per day from the Shine My Ride YouTube channel. -->
+<section id="smr-dyt" class="smr-dyt" aria-labelledby="smr-dyt-h">
+<style>
+#smr-dyt{--y:#ffda3e;--dk:#081622;--bl:#087bc1;box-sizing:border-box;background:var(--dk);color:#fff;font-family:Arial,Helvetica,sans-serif;padding:44px 16px;margin:0}
+#smr-dyt *,#smr-dyt *::before,#smr-dyt *::after{box-sizing:border-box}
+#smr-dyt .dyt-wrap{max-width:860px;margin:0 auto}
+#smr-dyt .dyt-label{display:inline-block;background:var(--y);color:var(--dk);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin:0 0 12px}
+#smr-dyt h2{margin:0 0 6px;font:700 clamp(22px,5.2vw,32px)/1.2 Arial,Helvetica,sans-serif;color:#fff}
+#smr-dyt .dyt-sub{margin:0 0 18px;color:#bdcbd7;font-size:15px;line-height:1.45}
+#smr-dyt .dyt-frame{position:relative;width:100%;aspect-ratio:16/9;background:#05121b;border-radius:14px;overflow:hidden;border:1px solid #173146;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#smr-dyt .dyt-play{all:unset;position:absolute;inset:0;cursor:pointer;display:block;width:100%;height:100%}
+#smr-dyt .dyt-play:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
+#smr-dyt .dyt-play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#smr-dyt .dyt-play::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,34,0) 55%,rgba(8,22,34,.65))}
+#smr-dyt .dyt-btn{position:absolute;z-index:2;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--y);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.45);transition:transform .15s ease}
+#smr-dyt .dyt-btn svg{width:30px;height:30px;margin-left:5px;fill:var(--dk)}
+#smr-dyt .dyt-play:hover .dyt-btn{transform:scale(1.08)}
+#smr-dyt .dyt-dur{position:absolute;z-index:2;right:10px;bottom:10px;background:rgba(5,18,27,.85);color:#fff;font-size:12px;font-weight:700;padding:3px 7px;border-radius:6px}
+#smr-dyt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#smr-dyt .dyt-meta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin-top:14px}
+#smr-dyt .dyt-title{margin:0;font-size:16px;line-height:1.35;font-weight:700;color:#fff;flex:1 1 260px}
+#smr-dyt .dyt-more{display:inline-block;color:var(--dk);background:var(--y);font-weight:700;font-size:14px;text-decoration:none;padding:11px 18px;border-radius:999px;white-space:nowrap}
+#smr-dyt .dyt-more:hover{filter:brightness(1.07)}
+#smr-dyt .dyt-more:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:520px){#smr-dyt{padding:32px 14px}#smr-dyt .dyt-btn{width:64px;height:64px;margin:-32px 0 0 -32px}#smr-dyt .dyt-more{width:100%;text-align:center}}
+@media (prefers-reduced-motion:reduce){#smr-dyt .dyt-btn{transition:none}}
+</style>
+<div class="dyt-wrap">
+  <span class="dyt-label">Today&rsquo;s video</span>
+  <h2 id="smr-dyt-h">Watch a Shine My Ride 757 video</h2>
+  <p class="dyt-sub">A new pick from our YouTube channel every day.</p>
+  <div class="dyt-frame" id="smr-dyt-frame" aria-live="polite"></div>
+  <div class="dyt-meta">
+    <p class="dyt-title" id="smr-dyt-title">&nbsp;</p>
+    <a class="dyt-more" href="https://www.youtube.com/@shinemyride757" target="_blank" rel="noopener">More on YouTube</a>
+  </div>
+  <noscript><p class="dyt-sub" style="margin-top:12px">Watch us on <a style="color:#ffda3e" href="https://www.youtube.com/@shinemyride757">YouTube</a>.</p></noscript>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('smr-dyt'); if(!root||root.getAttribute('data-ready'))return; root.setAttribute('data-ready','1');
+  /* ---- CONFIG ---- */
+  var MODE='long';          /* 'long' = full-length videos only (16:9). 'all' = also include Shorts. */
+  var MAX_N=50;             /* cycle through at most the N most recent eligible uploads */
+  var EXCLUDE=["X2flKpav9Zk"]; /* video IDs never shown on the homepage */
+  var FEED_URL='https://shiney1017.github.io/smr-preview-3a7212e2/videos.json'; /* optional auto-refreshing videos.json; empty = use the built-in list only */
+  /* [id, title, isShort] newest first. Snapshot taken 2026-11-27 */
+  var SNAP=[["0Z0biwGqn5I","He Washed the Boss's Car on Thanksgiving. Then He Opened the Box. | Washin' Cars Ep. 3",0],["1YyqNGtU0FM","Your Ceramic Coating Will Not Stop Salt Spray #shorts",1],["DKfjpl_SHtk","Rinse the Salt Before You Wipe (After the Storm) #shorts",1],["_fiiOOs2qDw","Car Sat in Flood Water This Thanksgiving? Don't Start It. #shorts",1],["tTnbSLY9DxI","She Said Friday. He Took 14 Trucks. | Washin' Cars Ep. 2",0],["crtZyxVE67Q","14 Trucks, 1 Van, and Her Ultimatum: \"Friday. Or I Don't Come Home.\" | Washin' Cars Ep. 2",0],["G6XPrlSlNlo","Don't Wash Your Car Tonight (Hampton Roads Storm) #shorts",1],["t4x85Seoqbs","Thanksgiving Spill in the Car? Blot It, Don't Rub It #shorts",1],["5nb882UGL_4","She Said Washin' Cars Was Beneath Me… Then 5:30 AM Happened | Washin' Cars Ep. 1",0],["-0GO2IXMa58","Parked by the Water Tonight? Move It. #shorts",1],["t2Jj6_M3ec8","3 Questions Before You Pay for Ceramic Coating #shorts",1],["6uN0FhnCNVU","9H Is a Pencil Test, Not a Rock Test #shorts",1],["9bIjNcogseQ","Ceramic Coating Will Not Stop a Rock Chip #shorts",1],["A58TlsSOF6A","'Scratchproof' Ceramic Coating Is a Lie. Here's What It Really Does",0],["yQ2CfzS-PeQ","A Normal Wash Often Won't Lift Bonded Iron #shorts",1],["ZEjXeT4zZ0A","Those Orange Spots Are Iron From the Rotor #shorts",1],["ssa30AFFcmY","Those Orange Spots Aren't the Aluminum Rusting #shorts",1],["uGmJKKiszaU","Why Your Wheels Look Rusty (It's Iron From the Brakes)",0],["MKNSgzamyuk","Streak-Free Car Glass, GTA 6 Style #shorts",1],["zM-44dC7Q3E","GTA 6 Leather Seats: Don't Scrub, Do This #shorts",1],["fYNLwUFd9vE","He Detailed Cars Like GTA 6... Then the Brush Truck Showed Up #shorts",1],["TtbFy2on6oY","Why Headlight Restorations Turn Yellow Again #shorts",1],["7wv1Y-4kng4","Why Headlights Turn Yellow: It's the Plastic #shorts",1],["AGiny0wUPdY","Cloudy Headlights Put Out Just 22% of the Light (AAA) #shorts",1],["euNEF-sYagk","Why Headlights Turn Yellow (And Why Most Restorations Don't Last)",0],["-lMuGIWmQkQ","Yellow Headlights = GTA 6 Boss Fight #shorts",1],["QFs2xl2wBtI","Pet Hair in a GTA 6 Safehouse? The Pro Move #shorts",1],["uu87hBNWqXA","In GTA 6 You Clean the Wheels First (Never Like This) #shorts",1],["DlksjJGuIPE","The Final Boss of Car Detailing Is a Bird (GTA 6 Parody) #shorts",1],["eXd1UUZEgCo","Stop Wiping Dust Off Your Car With a Dry Towel (GTA 6 Parody) #shorts",1],["ttNGgc_9INQ","How to Pass the Car Wash Mission: Two-Bucket Method (GTA 6 Parody) #shorts",1],["oslVh6OMVng","If Car Detailing Was GTA 6 | 4 Missions, 4 Real Detailing Tips",0],["FpkYGH_31sQ","If Car Detailing Was GTA 6 | 5 Missions, 5 Real Detailing Tips",0],["1p6Zax6wVrc","Road Salt Doesn't Get Used Up When It Rusts Your Car #shorts",1],["ilzYbgQe7EE","Salt Air Can Rust Your Car Even When It Feels Dry #shorts",1],["bs2UyYn6Sf0","How to Wash Road Salt Off Your Car (AAA Tips) #shorts",1],["CNwZqh8QOyY","Road Salt vs Your Car: How Salt Causes Rust (757 Winter Guide)",0],["gzANh5FUKuQ","Why Matte Paint Is Rough on Purpose (Not Dirty) #shorts",1],["3vzUB9e-knM","One Wrong Wipe = Permanent Shiny Spot on Matte Paint #shorts",1],["iPHefcg8dzI","Never Wax Matte Paint: Here's the Science #shorts",1],["cDLI5sleyRI","Matte Paint Care: Why Wax & Polish Ruin It (The Science + How to Wash It)",0],["2cyNCZOjFX4","Why a Hot Day Etches Bird Poop Into Clear Coat Fast #shorts",1],["Uv9ZMBcsHUA","Never Dry Wipe a Bird Dropping Off Your Paint #shorts",1],["ra2U066Pong","Bird Poop Isn't Acid: It's Enzymes Eating Your Clear Coat #shorts",1],["cq0THO5OJsM","Bird Poop vs Clear Coat: It's Enzymes, Not Acid (How to Remove It)",0],["KEd61CxSdvw","Rain Hit Your Fresh Ceramic Coating? Don't Scrub It #shorts",1],["D82q7cjS8Q4","Never Chase a Water Spot With a Buffer #shorts",1],["hNRGCg1OBqs","Can You Use Vinegar on a Ceramic Coating? #shorts",1],["ELua_eGVzrM","Mineral Deposits on Ceramic Coating: Safe Removal, Step by Step",0],["Sltw0p3cybA","How Pros Measure Your Clear Coat #shorts",1],["mzM9w8AJuL8","What Color Is Your Scratch? #shorts",1],["VQKa1Z2gdO4","The Fingernail Test for Car Scratches #shorts",1],["XkDLcK3kDEU","Can Your Scratches Be Polished Out? 5 Tests Before You Buff",0],["_kzJ2KsDc7E","Water Spot: Wash It or Repaint It? #shorts",1],["UDK2v7utohs","Can Rain Actually Eat Your Paint? #shorts",1],["6jNjEhzY-uQ","Why Water Spots Leave a Ring #shorts",1],["DUOG0TRLAN4","What If One Water Drop Could Etch Your Paint?",0],["RsFgNM7Nfcs","Can Polishing Fix Peeling Clear Coat?",1],["JAg4wutRcD0","Why Clear Coat Peels All At Once",1],["XLx7wbJw2XY","Your Clear Coat Is Thinner Than Paper",1],["0wIb4D2eO6M","What If Your Clear Coat Is Thinner Than Paper?",0],["QpVR2XgDkkM","Your Detailing Lead Went Quiet? That Doesn't Mean No #Shorts",1],["23TmZOM5U6s","Why Your Detailing Quotes Never Get Booked #Shorts",1],["tPBYpo7zlAI","Too Many Questions Are Killing Your Detailing Leads #Shorts",1],["6hsavG2hdiQ","Stop Texting Detailing Customers a Naked Price #Shorts",1],["1qwdmKY51rA","Your Detailing Lead Didn't Ghost You. You Were Too Slow #Shorts",1],["X2flKpav9Zk","5 Reasons Detailing Leads Go Cold (And the Fix for Each One)",0],["MvIkFBSzXt0","Why Customers Ghost Your Detailing Quote (Text This Instead)",1],["oY90U8qtu2c","Ceramic Coating Explained: Is It Worth It? | Hampton Roads 757",0],["G028LRe58ks","Take control of your life 😱💰 #detailing #cardetailing #car #ragstoriches #bossup #llc #business",1],["PDVOwpxwnk4","This is your sign! #detailing #cardetailing #viral #millionaire #selfmade",1],["VtygpKUu6TM","Wake up! Escape the rat race #detailing #car #detailingpro #cardetailing #757 #business",1],["-0bQC7yYHTQ","The Detailing Chronicles: A dead rodent in the air vent #car #detailing #cardetailing #detailingpro",1],["xES1WuXgud8","Make 50k a month detailing & never clock in again! #car #detailing #cardetailing #llc #detailingpro",1],["VkPJIXox0xM","WARNING ⚠️: learn how to scale your mobile detailing business! #car #detailing #cardetailing #llc",1],["aRVsoRKI1Wc","WARNING ⚠️: Shine My Ride 757- learn how to make $1,000,000,000 #detailing #cardetailing #car #llc",1],["iAO0qpSJyNI","Make $1,000,000 Mobile Detailing! #car #detailing #cardetailing #detailingpro #llc #business",1],["5PEal-KPm-g","WARNING: DONT WATCH TILL END IF YOUR HOME ALONE! #detailing #cardetailing #detailingpro #llc",1],["MBVK9nkixyU","WARNING ⚠️ : Mobile Detailing. #757 #car #detailing #uppbeat #cardetailing #detailingpro #llc",1],["fjPnzjg3R6Y","Shine My Ride 757: Mobile Detailing.",1],["Sd4MhBc8Pvo","Shine My Ride 757: Mobile Detailing. Learn how to scale your detailing business. #car #detailing",1],["UgqU3M0UDAA","Shine My Ride 757: Mobile Detailing. Learn how to scale your mobile detailing business #detailing",1],["3zRio1OH0gE","Shine My Ride 757: Mobile Detailing. Scale Your mobile detailing business now. #car #detailing #757",1],["RX_XPKIKTgU","Shine My Ride 757: Mobile Detailing. Learn how to scale your detailing business to make $50k a month",1],["QRh61KVc984","Shine My Ride 757: Mobile Detailing. #757 #car #detailing #uppbeat #detailingpro #llc #business",1],["jHyELqPWkPM","Shine My Ride 757: Mobile Detailing. Learn how to scale your business to $50k per month! #cardetail",1],["GnYbkp_hL8A","Shine My Ride 757: Mobile Detailing. #757 #car #detailing #cardetailing #llc",1],["hcUIgb-qRW8","Shine My Ride 757: Mobile Detailing. learn how to scale your detailing business to $50k a month.",1],["tBp1zqs3jK0","Shine My Ride 757: Mobile Detailing #757 #car #detailing #uppbeat #cardetailing #detailingpro #llc",1],["nJiNq1B4qrc","Shine My Ride 757: Mobile Detailing. Learn how to scale your mobile detailing business #car #detail",1],["GplfUg-bFnk","Shine My Ride 757: Mobile Detailing. Learn how to make $50k a month Detailing! #757 #detailing #car",1],["vPUwEc_j124","Shine My Ride 757: Mobile Detailing. Learn how to scale your detailing business to $50k a month!",1],["6y1tAsOMBpQ","Shine My Ride 757: Mobile Detailing. Learn how to Scale your Detailing business. #757 #detailing",1],["M2V8c1VhzfA","Shine My Ride 757: Mobile Detailing #757 #car #detailing #detailingpro #llc #business",1],["OKV2vFcj8Zs","Shine My Ride 757: Mobile Detailing #757 #car #uppbeat #detailing #cardetailing #detailingpro #llc",1],["K67Tdgh8jLA","Shine My Ride 757: Mobile Detailing. Learn how to scale your detailing business! #757 #car #detail",1],["ua6Kr37oowI","Shine My Ride 757: Mobile Detailing #757 #car #uppbeat #detailing #cardetailing #detailingpro",1],["I2haN9sG-RQ","Shine My Ride 757: Mobile Detailing and Ceramic Coatings. Follow these tips to help you make $50k/M",1],["R6iqbJ0d3j8","Shine My Ride 757: Mobile Detailing and Ceramic Coatings follow these tips to make $50k+ a month!",1],["0MWGS_QtsAU","Shine My Ride 757: Mobile Detailing. We can help you scale your detailing business to $50k a month",1],["y55SmNBXXl0","Shine My Ride 757: Mobile Detailing. Follow these tips and tricks to help you make $50k a month!",1],["cXnMNSGqJK4","Shine My Ride 757: Mobile Detailing. Learn how to make $50k a month mobile detailing #757 #detailing",1],["0KoUHDVOqCg","Shine My Ride 757: Mobile Detailing. Follow these tips to help you make $50k a month #757 #car",1],["YkCl_YaDi8I","Shine My Ride 757: Mobile Detailing. Learn how to make $50k+ per month detailing #757 #car #uppbeat",1],["40zj6VzCMTU","Shine My Ride 757: Mobile Detailing. Detailing tips to help you make $50k a month.",1],["fhCSvHgrHh8","Follow these tips to help you make $50k a month detailing #757 #uppbeat #cardetailing #detailing",1],["F3HnedQN_0o","Shine My Ride 757 Mobile Detailing located in Virginia Beach. Learn how to scale your detailing biz!",1],["kiMjTGxl6vs","Shine My Ride 757 Detailing tips to make 50k a month and scale your business! #757 #cardetailing",1],["6hUiyFlsfmU","Shine My Ride 757: Mobile Detailing and Ceramic Coatings. Subscribe for more detailing tips #757",1],["h8yooQp1lFA","Shine My Ride 757: Mobile Detailing and Ceramic Coatings. Pro Detailing tips and tricks #757 #car",1],["4g36NtPEhKQ","Shine My Ride 757: Mobile Detailing and Ceramic Coatings, Like, Follow and subscribe for more tips!",1],["BnTA8anWljI","Shine My Ride 757: Mobile Detailing. Best insider tips and tricks to help scale your business! #757",1],["S-hT_Ge619Y","Shine My Ride 757: Mobile Detailing and Ceramic Coatings #757 #cardetailing #business #LLC",1],["xtlMClGDRJE","Shine My Ride 757: Mobile Detailing and Ceramic Coatings located in Virginia Beach #shineon #757",1],["hfos5RscWVc","Shine My Ride 757: Mobile Detailing and Ceramic Coatings Located in Hampton Roads 757 #car # #757",1],["RNxqMnb7AfE","Shine My Ride 757: Mobile Detailing and Ceramic Coatings #car #757 #detailing #detailingpro #uppbeat",1],["mFhhg19Vh68","Shine My Ride 757: Mobile Detailing and Ceramic Coatings Virginia Beach #757 #VB #cardetailing",1],["CYGp7dwahMU","How I make $800 in 4 hours detailing-Shine My Ride 757",1],["BsWlpxQZKdI","Shine My Ride 757: Mobile Detailing and Ceramic Coatings Hampton Roads 757",1],["DolmxYGIZgA","Shine My Ride 757: Mobile Detailing and Ceramic Coatings located in Hampton Roads 757 we come to you",1],["mDsUR4nJ2hk","We can help you scale your Mobile Detailing business to 7 figures and beyond! Follow our journey!",1],["Yp6HHJy34Tc","Shine My Ride 757: Mobile Detailing and Ceramic Coatings",1],["PijQi6G20kY","Shine My Ride 757: Mobile Detailing located in Virginia Beach. Visit www.smrdetailing.com",1],["Y1uJCogeDr8","Shine My Ride 757: Mobile Detailing",1],["MJ9ZZkx0o2w","Mobile Detailing Virginia Beach and Surrounding Hampton roads area.",0]];
+  /* ---- END CONFIG ---- */
+  var frame=document.getElementById('smr-dyt-frame'),ttl=document.getElementById('smr-dyt-title');
+  function todayET(){
+    if(window.SMR_DYT_TODAY)return window.SMR_DYT_TODAY;
+    try{return new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+    catch(e){return new Date().toISOString().slice(0,10);}
+  }
+  function dayNum(s){var p=s.split('-');return Math.floor(Date.UTC(+p[0],+p[1]-1,+p[2])/864e5);}
+  function pool(list){
+    var o=[];for(var i=0;i<list.length;i++){var v=list[i];
+      if(EXCLUDE.indexOf(v[0])>-1)continue; if(MODE!=='all'&&v[2])continue; o.push(v);}
+    return o.slice(0,MAX_N);
+  }
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function render(list,offset){
+    var p=pool(list); if(!p.length)return false;
+    var v=p[(dayNum(todayET())+(offset||0))%p.length];
+    root.setAttribute('data-video-id',v[0]);
+    ttl.textContent=v[1];
+    frame.innerHTML='<button class="dyt-play" type="button" aria-label="Play video: '+esc(v[1])+'"><img alt="" decoding="async" src="https://i.ytimg.com/vi/'+v[0]+'/maxresdefault.jpg"><span class="dyt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>';
+    var b=frame.firstChild,img=b.firstChild,tried=0;
+    img.addEventListener('error',function(){ if(!tried){tried=1;img.src='https://i.ytimg.com/vi/'+v[0]+'/hqdefault.jpg';} else if((offset||0)<5){render(list,(offset||0)+1);} });
+    img.addEventListener('load',function(){ if(img.naturalWidth&&img.naturalWidth<=120&&(offset||0)<5){render(list,(offset||0)+1);} }); /* 120px placeholder = missing video */
+    b.addEventListener('click',function(){
+      frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v[0]+'?autoplay=1&rel=0&playsinline=1" title="'+esc(v[1])+'" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+    });
+    return true;
+  }
+  function start(){
+    render(SNAP,0);
+    if(!FEED_URL)return;
+    var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort();},3000);
+    fetch(FEED_URL,{cache:'no-cache',signal:c?c.signal:undefined}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+      clearTimeout(t); if(!j||!j.videos||!j.videos.length)return;
+      var list=j.videos.map(function(x){return[x.id,x.t,x.s?1:0];});
+      var cur=root.getAttribute('data-video-id'),np=pool(list);
+      if(!np.length)return; var nv=np[dayNum(todayET())%np.length];
+      if(nv[0]!==cur&&!frame.querySelector('iframe'))render(list,0); /* never interrupt a playing video */
+    }).catch(function(){});
+  }
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start();}},{rootMargin:'500px'});io.observe(root);}else start();
+})();
+</script>
+</section>
+
+<div class="fake">[ homepage content below ]</div></body></html>
